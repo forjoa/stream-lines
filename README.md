@@ -5,6 +5,15 @@
 Parse **NDJSON** and **Server-Sent Events** from streaming responses, the same way in Node, browsers and
 **React Native** (`expo/fetch`), the transports LLM APIs and agent backends stream over.
 
+## Install
+
+```bash
+npm i github:forjoa/stream-lines
+```
+
+Ships TypeScript sources (`exports` points at `src/index.ts`), which Vite, Next.js, Expo/Metro, tsx and Bun compile
+directly. Try it in the [playground](https://llm-toolkit-playground.vercel.app).
+
 ```ts
 import { fetch } from "expo/fetch"; // or global fetch
 import { ndjson, sse } from "stream-lines";
